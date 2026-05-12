@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chattiamo su Telegram</title>
+    <style>
+        /* Reset dei margini e font di base */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f6f8;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Stile della scritta */
+        h1 {
+            font-size: 2.5rem;
+            color: #1c1e21;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        /* Stile del pulsante Telegram */
+        .telegram-btn {
+            background-color: #24A1DE; /* Colore ufficiale di Telegram */
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(36, 161, 222, 0.3);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        /* Effetto click/pressione per mobile e desktop */
+        .telegram-btn:hover, .telegram-btn:active {
+            background-color: #1d82b5;
+            transform: scale(0.97);
+        }
+
+        /* Icona SVG di Telegram nel bottone */
+        .telegram-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 12px;
+            fill: currentColor;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Testo principale -->
+    <h1>Chattiamo</h1>
+
+    <!-- Pulsante: Sostituisci IL_TUO_USERNAME con il tuo vero username di Telegram (senza la @) -->
+    <a href="https://t.me/claudiaonly2026" class="telegram-btn" target="_blank" rel="noopener noreferrer">
+        <svg class="telegram-icon" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.415-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.888-.662 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        Apri Telegram
+    </a>
+
+</body>
+</html>
